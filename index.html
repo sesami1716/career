@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesami1716 | Webアプリケーションエンジニア</title>
+<meta name="description" content="Java / Spring Boot を中心にWebアプリケーションのバックエンドを開発しているエンジニアの経歴です。">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Sesami1716 | Webアプリケーションエンジニア">
+<meta property="og:description" content="Java / Spring Boot を中心にWebアプリケーションのバックエンドを開発しているエンジニアの経歴です。">
+<meta name="twitter:card" content="summary">
+<style>
+/* Single light look, matched to the reference career page: one 680px column, system Japanese fonts */
+:root {
+  --bg: #f7f7f5; --fg: #333; --muted: #666; --sub: #555; --line: #ddd;
+  --bar: #7fb4e8; --ok-bg: #dcefe1; --ok-fg: #2f6f45;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+main {
+  max-width: 680px; margin: 0 auto;
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+  padding-block: 0 64px;
+}
+h1, h2, h3, p, ul, dl, dd, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+
+.hero { padding: 56px 0 8px; }
+.hero h1 { font-size: 2rem; line-height: 1.3; }
+.hero .role { margin-top: 4px; font-weight: 600; }
+.hero .lead { margin-top: 16px; }
+
+section { padding-top: 48px; }
+h2 { font-size: 1.125rem; }
+
+.can-do li { margin-top: 16px; }
+.can-do h3 { font-size: 1rem; }
+.can-do p { color: var(--sub); font-size: 0.9375rem; }
+
+.status { margin-top: 16px; font-size: 0.875rem; line-height: 1.7; }
+.status h3 { margin-top: 14px; font-size: 0.8125rem; color: var(--muted); }
+.skills li, .axis { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+.status .name { flex: 0 0 7.6em; }
+.status .yrs { flex: 0 0 3.6em; text-align: right; font-variant-numeric: tabular-nums; }
+.status .track {
+  position: relative; flex: 1; height: 14px;
+  background: repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px var(--year, 10%));
+  border-right: 1px solid var(--line);
+}
+.skills .track i { position: absolute; top: 3px; height: 8px; border-radius: 2px; background: var(--bar); }
+.axis .track { background: none; border: 0; height: 1.4em; }
+.axis .track i { position: absolute; top: 0; font-style: normal; font-size: 0.6875rem; color: var(--muted); white-space: nowrap; }
+.avail { margin-bottom: 24px; }
+.avail dl { margin-top: 12px; }
+.avail dl div { display: flex; gap: 12px; margin-top: 2px; }
+.avail dt { flex: 0 0 4em; color: var(--muted); }
+.avail dd { flex: 1; min-width: 0; }
+.open b { display: inline-block; margin-right: 10px; padding: 0 10px; border-radius: 3px; background: var(--ok-bg); color: var(--ok-fg); font-weight: 400; }
+.status-note { margin-top: 16px; color: var(--muted); font-size: 0.75rem; }
+.tags { color: var(--muted); font-size: 0.875rem; }
+.tags li { display: inline; }
+.tags li + li::before { content: " / "; }
+
+.history > li { margin-top: 28px; }
+.history .period { color: var(--muted); font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+.history h3 { font-size: 1rem; line-height: 1.6; }
+.history .org { color: var(--muted); font-size: 0.875rem; }
+.history .desc { margin-top: 6px; font-size: 0.9375rem; }
+.history .tags { margin-top: 4px; }
+.other { margin-top: 28px; color: var(--muted); font-size: 0.875rem; }
+
+.certs li { margin-top: 4px; font-size: 0.9375rem; }
+footer { padding: 24px 20px 40px; color: var(--muted); font-size: 0.8125rem; text-align: center; }
+</style>
+
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1>Sesami1716（Sekiguchi Sayumi）</h1>
+    <p class="role">Webアプリケーションエンジニア</p>
+    <div class="status avail">
+      <p class="open"><b>転職活動中</b>次の職場を探しています</p>
+      <dl>
+        <div><dt>現在</dt><dd>個人事業主として、不動産業界のWebサービス開発に参画</dd></div>
+        <div><dt>希望</dt><dd>設計・実装に深く関わりながら、一つのサービスの成長に長く携わりたい</dd></div>
+      </dl>
+    </div>
+    <p class="lead" id="lead">2017年からシステム開発に携わっています。Java / Spring Boot を中心に、toC・toBのWebアプリケーションのバックエンドを、要件定義からリリース・保守まで担当してきました。旅行・不動産業界のWebサービスでは、サブリーダーとしてPdMや品質管理部門との要件調整、メンバーの進捗確認も行いました。可読性と保守性を意識した設計を大切にしていて、最近はドメイン駆動設計を学んでいます。</p>
+  </header>
+
+  <section aria-labelledby="can-do">
+    <h2 id="can-do">できること</h2>
+    <ul class="can-do">
+      <li>
+        <h3>Java / Spring Boot でのWeb開発</h3>
+        <p>toC・toBのWebアプリケーションを、画面から内部処理、バッチの共通部品まで設計・実装します。</p>
+      </li>
+      <li>
+        <h3>RDBを使った設計・開発</h3>
+        <p>Oracle を中心に、PostgreSQL / SQL Server / MongoDB でのデータ設計、SQL・ストアドプロシージャの実装。</p>
+      </li>
+      <li>
+        <h3>高トラフィックを考慮した設計</h3>
+        <p>大規模セールを想定し、APMの実績値から負荷を算出してパフォーマンステストを設計・実施した経験があります。</p>
+      </li>
+      <li>
+        <h3>要件調整とチームの支援</h3>
+        <p>PdMとの要件調整、顧客向けの説明資料づくり、可読性・保守性を意識したコードレビューとジュニアエンジニアのフォロー。</p>
+      </li>
+      <li>
+        <h3>生成AIを活用した開発</h3>
+        <p>Codex を既存コードの調査や定型的な実装に使っています。生成されたコードは自分でレビューし、設計方針と規約に合わせてから取り込みます。</p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="stack">
+    <h2 id="stack">技術スタック</h2>
+    <div class="status" id="skills"></div>
+  </section>
+
+  <section aria-labelledby="history">
+    <h2 id="history">職歴</h2>
+    <ol class="history" id="history-list"></ol>
+    <p class="other">IT業界以前：2015年4月 – 2015年9月 ドラッグストアでの販売・在庫管理（正社員）、2015年10月 – 2016年11月 接客・物流・製造ラインのアルバイト</p>
+  </section>
+
+  <section aria-labelledby="certs">
+    <h2 id="certs">資格</h2>
+    <ul class="certs">
+      <li>AWS Certified Cloud Practitioner（2026年4月）</li>
+      <li>基本情報技術者試験（2021年10月）</li>
+      <li>Oracle Database Bronze SQL基礎I（2019年12月）</li>
+      <li>Oracle認定 Javaプログラマ Bronze SE 7/8（2017年9月）</li>
+      <li>普通自動車第一種運転免許（AT限定）（2015年3月）</li>
+    </ul>
+  </section>
+</main>
+<footer>© Sesami1716</footer>
+
+<script>
+(function () {
+  var works = [
+    { segs: [["2024-01", "2025-06"], ["2025-10", null]],
+      title: "バックエンドエンジニア（正社員 → 個人事業主）",
+      org: "SES企業 → 個人事業主として再参画 ／ 不動産 ／ チーム4〜20名",
+      desc: "不動産購入者向け契約情報ポータルのリニューアルを、要件定義からリリース・保守まで担当しています。既存画面の改修と新規画面の実装に加えて、メール送信の並列実行部品を新しく作り、各機能に散らばっていた送信処理を共通化しました。UATの不具合は、事象と影響が顧客に伝わる説明資料にまとめて報告しています。Codex を取り入れ、1人日目安の調査・実装タスクを約半日に短縮しました。",
+      tech: ["Java", "Spring Boot", "Freemarker", "JavaScript", "jQuery", "HTML/CSS", "Oracle", "Linux", "Subversion", "Backlog", "Codex"] },
+    { segs: [["2025-07", "2025-09"]],
+      title: "開発案件の推進（正社員）",
+      org: "証券会社（事業会社）",
+      desc: "事業会社の立場で、開発案件の要件資料作成とベンダーコントロールを担当しました。",
+      tech: [] },
+    { segs: [["2023-06", "2023-12"]],
+      title: "Webアプリケーションエンジニア（正社員）",
+      org: "SES企業 ／ 広告 ／ チーム6名",
+      desc: "基盤移行に伴うポータルサイトとマスタメンテナンス画面の構築を担当しました。業務アプリの利用履歴・お気に入り、お知らせ一覧／詳細など約20画面を設計からテストまで開発し、オフショアが作成した40画面の動作確認と修正も行いました。",
+      tech: ["Java", "Spring Boot", "Thymeleaf", "JavaScript", "jQuery", "HTML/CSS", "Oracle", "Linux", "Subversion", "Backlog"] },
+    { segs: [["2021-08", "2023-05"]],
+      title: "バックエンドエンジニア／サブリーダー（正社員）",
+      org: "SES企業 ／ 旅行 ／ チーム5〜6名（PJ全体 約100名）",
+      desc: "大手旅行サービスのBtoC Webサービスの追加開発を担当しました。クーポン、ポイントキャンペーン、ホテルの部屋別一覧、航空券予約のI/F変更などを、PdMとのMTGと毎日のハドルで要件を調整しながら設計・実装しました。大規模セールに備え、APMツール（JENNIFER）の実績値から負荷を算出してパフォーマンステストを設計・実施しました。",
+      tech: ["Java", "Spring Boot", "Struts", "Python", "Oracle", "MongoDB", "Linux", "Jenkins", "git", "Jira", "Confluence"] },
+    { segs: [["2020-03", "2021-07"]],
+      title: "BI・データ連携エンジニア（正社員）",
+      org: "SES企業 ／ 医療精密機械 ／ チーム4名",
+      desc: "SCMデータを Tableau で可視化する画面とデータソースの構築を、要件定義から運用保守まで担当しました。業務部門との打ち合わせに参加して実現可否を切り分け、複雑なデータ仕様を解析してデータ取得を効率化するVBAツールを作り、お客様から感謝されました。",
+      tech: ["Tableau", "Excel VBA", "PostgreSQL", "Oracle"] },
+    { segs: [["2019-04", "2020-02"]],
+      title: "Webアプリケーションエンジニア（正社員）",
+      org: "SES企業（在籍中に分社化により転籍） ／ 医療精密機械 ／ チーム7名",
+      desc: "社員教育の計画・実施記録を管理するシステムの新規開発で、Eラーニングシステムとのデータ連携を担当しました。C# のコンソールアプリとストアドプロシージャを作成し、連携先の担当エンジニアと都度すり合わせて設計フェーズを前倒しで終えました。",
+      tech: ["C#", "ASP.NET", "JavaScript", "jQuery", "HTML/CSS", "SQL Server", "git"] },
+    { segs: [["2018-08", "2019-02"]],
+      title: "Webアプリケーションエンジニア（正社員）",
+      org: "SES企業 ／ ITサービス ／ チーム4名",
+      desc: "SaaS利用者向けポータルサイトの保守開発で、マイページ画面の改修を設計書の作成からテストまで担当しました。",
+      tech: ["Java", "Struts", "HiRDB", "Subversion"] },
+    { segs: [["2017-11", "2018-05"]],
+      title: "PMO補佐（正社員）",
+      org: "SES企業 ／ 小売 ／ チーム6名",
+      desc: "ECサイト（オムニチャネルシステム）の二次開発で、進捗会議の資料作成と進行、納品物の作成を支援するVBAツールの作成を担当しました。前案件での働きが評価されての参画です。",
+      tech: ["Excel VBA", "Backlog"] },
+    { segs: [["2017-01", "2017-10"]],
+      title: "テストエンジニア（正社員）",
+      org: "SES企業 ／ 小売 ／ チーム20名",
+      desc: "ECサイトと新規スマートフォンアプリのシステムテストを担当しました。テスト仕様書の作成も行い、チームが2つに分かれた際は片方のリーダーとして割り振りと進捗管理をしました。",
+      tech: [] }
+  ];
+
+  var categories = [
+    ["言語", ["Java", "JavaScript", "HTML/CSS", "Python", "C#", "Excel VBA"]],
+    ["フレームワーク・ライブラリ", ["Spring Boot", "Struts", "Freemarker", "Thymeleaf", "jQuery", "ASP.NET"]],
+    ["データベース", ["Oracle", "MongoDB", "PostgreSQL", "SQL Server", "HiRDB"]],
+    ["インフラ・その他", ["Linux", "Subversion", "Backlog", "git", "Jenkins", "Jira", "Confluence", "Tableau"]]
+  ];
+
+  var d = new Date();
+  var NOW = d.getFullYear() * 12 + d.getMonth();
+  function mi(s) { if (!s) return NOW; var p = s.split("-"); return +p[0] * 12 + (+p[1] - 1); }
+  function ym(m) { return Math.floor(m / 12) + "年" + (m % 12 + 1) + "月"; }
+  function yrs(n) { return n >= 12 ? Math.floor(n / 12) + "年" : n + "ヶ月"; }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  var START = mi("2017-01"), SPAN = NOW - START + 1;
+  function pct(m) { return +((m - START) / SPAN * 100).toFixed(3); }
+  var yearW = (12 / SPAN * 100).toFixed(3) + "%";
+
+  var host = document.getElementById("skills");
+  var axis = el("div", "axis"); axis.setAttribute("aria-hidden", "true");
+  axis.appendChild(el("span", "name"));
+  var at = el("span", "track");
+  for (var y = 2017; y * 12 <= NOW; y += 3) { var t = el("i", null, String(y)); t.style.left = pct(y * 12) + "%"; at.appendChild(t); }
+  axis.appendChild(at);
+  axis.appendChild(el("span", "yrs"));
+  host.appendChild(axis);
+
+  categories.forEach(function (c) {
+    var rows = c[1].map(function (name) {
+      var months = {}, segs = [];
+      works.forEach(function (w) {
+        if (w.tech.indexOf(name) < 0) return;
+        w.segs.forEach(function (s) {
+          var a = mi(s[0]), b = mi(s[1]);
+          segs.push([a, b]);
+          for (var m = a; m <= b; m++) months[m] = 1;
+        });
+      });
+      return { name: name, n: Object.keys(months).length, segs: segs };
+    }).sort(function (a, b) { return b.n - a.n; });
+
+    host.appendChild(el("h3", null, c[0]));
+    var ul = el("ul", "skills");
+    rows.forEach(function (r) {
+      var li = el("li");
+      li.title = r.segs.map(function (s) { return ym(s[0]) + "〜" + (s[1] === NOW ? "現在" : ym(s[1])); }).join("、");
+      li.appendChild(el("span", "name", r.name));
+      var tr = el("span", "track"); tr.setAttribute("aria-hidden", "true"); tr.style.setProperty("--year", yearW);
+      r.segs.forEach(function (s) {
+        var i = el("i"); i.style.left = pct(s[0]) + "%"; i.style.width = (pct(s[1] + 1) - pct(s[0])).toFixed(3) + "%";
+        tr.appendChild(i);
+      });
+      li.appendChild(tr);
+      li.appendChild(el("span", "yrs", yrs(r.n)));
+      ul.appendChild(li);
+    });
+    host.appendChild(ul);
+  });
+  host.appendChild(el("p", "status-note", "職歴の期間から算出した使用時期と年数です。"));
+
+  var list = document.getElementById("history-list");
+  works.forEach(function (w) {
+    var li = el("li");
+    li.appendChild(el("p", "period", w.segs.map(function (s) { return ym(mi(s[0])) + " – " + (s[1] ? ym(mi(s[1])) : "現在"); }).join("、")));
+    var box = el("div");
+    box.appendChild(el("h3", null, w.title));
+    box.appendChild(el("p", "org", w.org));
+    box.appendChild(el("p", "desc", w.desc));
+    if (w.tech.length) {
+      var tags = el("ul", "tags");
+      w.tech.forEach(function (t) { tags.appendChild(el("li", null, t)); });
+      box.appendChild(tags);
+    }
+    li.appendChild(box);
+    list.appendChild(li);
+  });
+})();
+</script>
+</body>
+</html>
